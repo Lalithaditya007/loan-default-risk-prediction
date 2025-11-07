@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Model artifacts
+*.pkl
+*.json
+*.txt
+*.csv
+
+# Reports and generated files
+reports/
+*.png
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
